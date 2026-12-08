@@ -10,7 +10,6 @@ Welcome to the **Elon Musk Biography Website** repository! This website is dedic
 - [Usage](#usage)
 - [Contributing](#contributing)
 - [Technologies Used](#technologies-used)
-- [License](#license)
 
 ## Introduction
 
@@ -18,21 +17,17 @@ Elon Musk is a name synonymous with innovation and groundbreaking ideas. This we
 
 ## Features
 
-This website offers the following features:
-
-- **Biography**: Dive into the captivating story of Elon Musk's life, including his upbringing, education, early ventures, and his meteoric rise to success.
-- **Timeline**: Explore a visual timeline that showcases the key milestones and achievements throughout Elon Musk's career.
-- **Projects**: Discover the revolutionary projects initiated or led by Elon Musk, such as SpaceX, Tesla, Neuralink, and The Boring Company.
-- **Quotes**: Read some of Elon Musk's most thought-provoking and inspiring quotes.
-- **Resources**: Find a curated collection of articles, interviews, videos, and books related to Elon Musk for further exploration.
+- Profile with biographical details and highlights from Musk’s career.
+- Sections on education, companies, and milestones.
+- Fun facts and a downloadable Elon Musk fact card.
 
 ## Access
 
-To access this site, go to: [https://ramez08.github.io/](https://ramez08.github.io/)
+Open [index.html](index.html) locally. From the repository root you can also run `python3 -m http.server 8000` and visit http://localhost:8000.
 
 ## Usage
 
-Once the website is up and running, you can browse through the different sections to explore Elon Musk's biography, projects, timeline, quotes, and resources. Feel free to navigate using the provided menu or follow the internal links for a seamless browsing experience.
+Use the page menu to jump to the profile, milestones, and fact card.
 
 ## Contributing
 
@@ -49,10 +44,6 @@ Please ensure that your contributions align with the overall style and content o
 ## Technologies Used
 
 This website was developed using HTML, CSS, and JavaScript. It served as an opportunity for me to showcase my skills and knowledge in front-end web development. By utilizing these technologies, I was able to create an interactive and visually appealing biography website for Elon Musk. The combination of HTML for structure, CSS for styling, and JavaScript for interactivity allowed me to deliver a seamless user experience.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE), which allows you to use, modify, and distribute the code as per the terms stated in the license.
 
 ---
 
